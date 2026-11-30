@@ -752,8 +752,8 @@ const products = [
   image: "/shop/Spirit-1L.jpeg",
   gallery: [
     "/shop/Spirit-1L.jpeg",
-    "/shop/Spirit1-1L.png",
     "/shop/Spirit2-1L.png",
+    "/shop/Spirit3-1L.png",
   ],
   description: "Large capacity sports water bottle with carry strap | For office, school, gym and outdoor.",
   sizes: ["1L"],
@@ -821,6 +821,11 @@ const products = [
   stock: 90,
   badge: "",
   image: "/shop/Socks-grey.png",
+  gallery: [
+    "/shop/Socks-grey.png",
+    "/shop/Socks1.jpg",
+    "/shop/Socks2.jpg",
+  ],
   description: "Breathable 4 pack hiking socks.",
   sizes: ["S", "M", "L"],
   colours: ["Grey", "Olive", "Brown", "Black"]
