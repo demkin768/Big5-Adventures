@@ -757,7 +757,7 @@ const products = [
   ],
   description: "Large capacity sports water bottle with carry strap | For office, school, gym and outdoor.",
   sizes: ["1L"],
-  colours: [""]
+  colours: ["Grey", "Blue"]
 },
 
 {
