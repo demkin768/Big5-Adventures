@@ -782,6 +782,21 @@ const products = [
 },
 
 {
+  id: 52,
+  name: "Elephant Carvings",
+  category: "Accessories",
+  price: 22,
+  rating: 4.1,
+  reviews: 33,
+  stock: 20,
+  badge: "",
+  image: "/shop/Elephant.jfif",
+  description: "Hand-carved wooden Big Five figures, elephants, sourced from local artisans.",
+  sizes: ["One Size"],
+  colours: ["Natural Wood"]
+},
+
+{
   id: 47,
   name: "Outdoor Multicam Tactical G2 CP Uniform",
   category: "Clothing",
@@ -852,15 +867,35 @@ const products = [
 
 {
   id: 28,
-  name: "Carvings",
+  name: "Giraffe Carvings",
   category: "Accessories",
-  price: 22,
-  rating: 4.8,
+  price: 20,
+  rating: 4.2,
   reviews: 33,
   stock: 20,
   badge: "NEW",
   image: "/shop/Carvings.png",
-  description: "Hand-carved wooden Big Five figures and ornaments, sourced from local artisans.",
+  gallery: [
+    "/shop/Carvings.png",
+    "/shop/Giraffe.jfif",
+    "/shop/Giraffe1.jfif",
+  ],
+  description: "Hand-carved wooden giraffes's figures and ornaments, sourced from local artisans.",
+  sizes: ["One Size"],
+  colours: ["Natural Wood"]
+},
+
+{
+  id: 50,
+  name: "Lion Carvings",
+  category: "Accessories",
+  price: 22,
+  rating: 4.5,
+  reviews: 33,
+  stock: 20,
+  badge: "",
+  image: "/shop/Lion.jfif",
+  description: "Hand-carved wooden Big Five figures, lions, sourced from local artisans.",
   sizes: ["One Size"],
   colours: ["Natural Wood"]
 },
@@ -898,6 +933,21 @@ const products = [
     { name: "Green", image: "/shop/MS-Duffel1.jpg" },
     { name: "Brown", image: "/shop/MS-Duffel2.png" },
   ]
+},
+
+{
+  id: 51,
+  name: "Rhino Carvings",
+  category: "Accessories",
+  price: 22,
+  rating: 4.5,
+  reviews: 33,
+  stock: 20,
+  badge: "",
+  image: "/shop/Rhino.jfif",
+  description: "Hand-carved wooden Big Five figures, rhinos, sourced from local artisans.",
+  sizes: ["One Size"],
+  colours: ["Natural Wood"]
 },
 
 ];
