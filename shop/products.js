@@ -633,7 +633,7 @@ const products = [
   image: "/shop/Lion-Mtshirt.png",
   description: "Soft cotton tee, plain by default with the option of a Big Five animal print.",
   sizes: ["S", "M", "L", "XL", "XXL"],
-  colours: ["White", "Khaki", "Jungle Green", "Grey", "Black"],
+  colours: ["Jungle Green", "Khaki", "White", "Grey", "Black"],
   animals: [
     { name: "Plain", image: "/shop/Men-Tshirt.jpg" },
     { name: "Lion", image: "/shop/Lion-Mtshirt.png" },
@@ -653,10 +653,10 @@ const products = [
   reviews: 64,
   stock: 50,
   badge: "",
-  image: "/shop/Women-Tshirt.png",
+  image: "/shop/Leopard-Wtshirt.png",
   description: "Soft cotton tee, plain by default with the option of a Big Five animal print.",
   sizes: ["S", "M", "L", "XL"],
-  colours: ["White", "Khaki", "Jungle Green", "Grey", "Black"],
+  colours: ["Jungle Green", "Khaki", "White", "Grey", "Black"],
   animals: [
     { name: "Plain", image: "/shop/Women-Ptshirt.png" },
     { name: "Lion", image: "/shop/Lion-Wtshirt.png" },
@@ -847,6 +847,40 @@ const products = [
 },
 
 {
+  id: 53,
+  name: "Women's Plain T-Shirt",
+  category: "Clothing",
+  price: 27,
+  rating: 4.3,
+  reviews: 64,
+  stock: 50,
+  badge: "",
+  image: "/shop/Women-Tshirt.png",
+  gallery: [
+    "/shop/Women-Tshirt.png",
+    "/shop/Women-Ptshirt.png",
+  ],
+  description: "Soft cotton tee, plain option.",
+  sizes: ["S", "M", "L", "XL"],
+  colours: ["Jungle Green", "Khaki", "White", "Grey", "Black"],
+},
+
+{
+  id: 54,
+  name: "Men's Plain T-Shirt",
+  category: "Clothing",
+  price: 27,
+  rating: 4.2,
+  reviews: 71,
+  stock: 50,
+  badge: "",
+  image: "/shop/Men-Tshirt.jpg",
+  description: "Soft cotton tee, plain by default with the option of a Big Five animal print.",
+  sizes: ["S", "M", "L", "XL", "XXL"],
+  colours: ["Jungle Green", "Khaki", "White", "Grey", "Black"],
+},
+
+{
   id: 27,
   name: "Beads and Necklaces",
   category: "Accessories",
@@ -876,7 +910,7 @@ const products = [
   badge: "NEW",
   image: "/shop/Carvings.png",
   gallery: [
-    "/shop/Carvings.png",
+    "/shop/Giraffe.jpg",
     "/shop/Giraffe.jfif",
     "/shop/Giraffe1.jfif",
   ],
